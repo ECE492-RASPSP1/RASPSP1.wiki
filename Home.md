@@ -20,15 +20,15 @@ The project is part of the ECE 492 - Design Project at the University of Alberta
   </tr>
   <tr>
     <th>Pushkar Sabharwal</th>
-    <th>psabharw@ualberta.ca</th>
+    <th>psabharw</th>
   </tr>
   <tr>
     <th>Kin Jiengphattanakit </th>
-    <th>jiengpha@ualberta.ca</th>
+    <th>jiengpha</th>
   </tr>
   <tr>
     <th>Kieran Bererton</th>
-    <th>kbererto@ualberta.ca</th>
+    <th>kbererto</th>
   </tr>
 
  </table>
